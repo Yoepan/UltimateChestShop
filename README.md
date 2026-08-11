@@ -9,7 +9,7 @@ You can download the latest version of Ultimate Chest Shop exclusively on Modrin
 
 ## How to Report a Bug
 If you found an issue, please click on the **[Issues](https://github.com/Yoepan/UltimateChestShop/issues)** tab above and provide:
- 1. Your server version (e.g., Paper 1.21.1++)
+ 1. Your server version (e.g., Paper 1.21)
  2. The plugin version you are using
  3. Any console errors or logs (use Pastebin)
  4. Steps to reproduce the bug
